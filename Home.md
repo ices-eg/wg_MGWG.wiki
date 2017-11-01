@@ -2,7 +2,7 @@
 
 ## List of Research Topics
 
-1. Comparison of traditional and state-space models (T Miller)
+1. [Comparison of traditional and state-space models](State-space) (T Miller)
 
 ## Evaluation of Topics
 
