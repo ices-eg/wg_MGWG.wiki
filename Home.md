@@ -2,7 +2,21 @@
 
 ## List of Research Topics
 
-1. [Comparison of traditional and state-space models](State-space) (T Miller)
+1. [Appropriate level of model complexity](Complexity)
+
+2. [Data-limited stock assessment](Data-limited)
+
+3. [Fitting models to unaggregated data](High-resolution)
+
+4. [Fitting models to length data](Length-data)
+
+5. [Management strategy evaluation](MSE)
+
+6. [Spatial smoothing of catch and survey data](Spatial-smoothing)
+
+7. [Comparison of traditional and state-space models](State-space) (T Miller)
+
+8. [Evaluating uncertainty](Uncertainty)
 
 ## Evaluation of Topics
 
