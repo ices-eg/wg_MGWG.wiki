@@ -12,11 +12,13 @@
 
 5. [Management strategy evaluation](MSE)
 
-6. [Spatial smoothing of catch and survey data](Spatial-smoothing)
+6. [Online stock assessment environments](Online)
 
-7. [Comparison of traditional and state-space models](State-space) (T Miller)
+7. [Spatial smoothing of catch and survey data](Spatial-smoothing)
 
-8. [Evaluating uncertainty](Uncertainty)
+8. [Comparison of traditional and state-space models](State-space) (T Miller)
+
+9. [Evaluating uncertainty](Uncertainty)
 
 ## Evaluation of Topics
 
