@@ -20,6 +20,8 @@
 
 9. [Evaluating uncertainty](Uncertainty)
 
+***
+
 ## Evaluation of Topics
 
 The main objective of this first meeting is to identify the research topics that
