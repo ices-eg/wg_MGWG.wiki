@@ -16,7 +16,7 @@
 
 7. [Spatial smoothing of catch and survey data](Spatial-smoothing)
 
-8. [Comparison of traditional and state-space models](State-space) (T Miller)
+8. [State-space vs. traditional models](State-space) (T Miller)
 
 9. [Evaluating uncertainty](Uncertainty)
 

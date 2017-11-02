@@ -1,4 +1,4 @@
-### Comparison of traditional and state-space models
+### State-space vs. traditional models
 
 (T Miller)
 
