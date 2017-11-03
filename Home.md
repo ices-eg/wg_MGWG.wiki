@@ -36,6 +36,8 @@ like:
 
 * Is this topic important for many stock assessment scientists?
 
+* What are the standard papers that people cite for this topic?
+
 * Is there another working group already working on this topic?
 
 * How can this be structured into the format of a medium-size journal paper?
