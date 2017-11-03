@@ -10,15 +10,17 @@
 
 4. [Fitting models to length data](Length-data)
 
-5. [Management strategy evaluation](MSE)
+5. [Methods to evaluate MPAs](MPA) (R Hilborn)
 
-6. [Online stock assessment environments](Online)
+6. [Management strategy evaluation](MSE)
 
-7. [Spatial smoothing of catch and survey data](Spatial-smoothing)
+7. [Online stock assessment environments](Online)
 
-8. [State-space vs. traditional models](State-space) (T Miller)
+8. [Spatial smoothing of catch and survey data](Spatial-smoothing)
 
-9. [Evaluating uncertainty](Uncertainty)
+9. [State-space vs. traditional models](State-space) (T Miller)
+
+10. [Evaluating uncertainty](Uncertainty)
 
 ***
 
