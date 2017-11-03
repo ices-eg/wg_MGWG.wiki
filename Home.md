@@ -1,5 +1,10 @@
 # ICES Methods WG
 
+(See [README](https://github.com/ices-eg/MGWG/blob/master/README.md) for
+practical matters regarding the upcoming meeting in Woods Hole)
+
+***
+
 ## List of Research Topics
 
 1. [Appropriate level of model complexity](Complexity)
