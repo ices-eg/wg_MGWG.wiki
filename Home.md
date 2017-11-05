@@ -27,6 +27,8 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 10. [Evaluating uncertainty](Uncertainty)
 
+11. [Co-linearity among survey time-series](colinear)
+
 ***
 
 ## Evaluation of Topics
