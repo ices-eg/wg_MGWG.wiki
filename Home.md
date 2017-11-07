@@ -29,7 +29,7 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 11. [Co-linearity among survey time-series](colinear)
 
-12. Methods to include data uncertainty (i.e. in indices, catch, etc) in stock assessment models
+12. [Methods to include data uncertainty (i.e. in indices, catch, etc) in stock assessment models](https://github.com/cadigann)
 
 13. Including uncertainty about M in a state-space stock assessment model
 
