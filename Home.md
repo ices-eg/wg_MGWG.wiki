@@ -29,6 +29,8 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 11. [Co-linearity among survey time-series](colinear)
 
+12. [Methods to include data uncertainty (i.e. in indices, catch, etc) in stock assessment models]
+
 ***
 
 ## Evaluation of Topics
