@@ -31,7 +31,7 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 12. Methods to include data uncertainty (i.e. in indices, catch, etc) in stock assessment models
 
-13. Including uncertainty about M in a state-space stock assessment model
+13. [Including uncertainty about M in a state-space stock assessment model](N Cadigan)
 
 ***
 
