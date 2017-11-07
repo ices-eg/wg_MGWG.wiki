@@ -31,7 +31,7 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 12. [Data Uncertainty](https://github.com/ices-eg/MGWG/wiki/Data-uncertainty)(N Cadigan)
 
-13. Including uncertainty about M in a state-space stock assessment model
+13. [M process error](https://github.com/ices-eg/MGWG/wiki/M-process-errors)(N Cadigan)
 
 ***
 
