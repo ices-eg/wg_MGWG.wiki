@@ -29,7 +29,7 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 11. [Co-linearity among survey time-series](colinear)
 
-12. [Methods to include data uncertainty (i.e. in indices, catch, etc) in stock assessment models](N Cadigan)
+12. [Data Uncertainty](https://github.com/ices-eg/MGWG/wiki/Data-uncertainty)(N Cadigan)
 
 13. Including uncertainty about M in a state-space stock assessment model
 
