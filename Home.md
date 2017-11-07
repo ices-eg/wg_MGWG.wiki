@@ -29,9 +29,11 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 11. [Co-linearity among survey time-series](colinear)
 
-12. [Data Uncertainty](https://github.com/ices-eg/MGWG/wiki/Data-uncertainty)(N Cadigan)
+12. [Data Uncertainty](https://github.com/ices-eg/MGWG/wiki/Data-uncertainty) (N Cadigan)
 
-13. [M process error](https://github.com/ices-eg/MGWG/wiki/M-process-errors)(N Cadigan)
+13. [M process error](https://github.com/ices-eg/MGWG/wiki/M-process-errors) (N Cadigan)
+
+14. [Sensitivity diagnostics](https://github.com/ices-eg/MGWG/wiki/Sensitivity-diagnostics-for-state-space-stock-assessment-models) (N Cadigan)
 
 ***
 
