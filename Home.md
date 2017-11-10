@@ -35,6 +35,8 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 14. [Sensitivity diagnostics](https://github.com/ices-eg/MGWG/wiki/Sensitivity-diagnostics-for-state-space-stock-assessment-models) (N Cadigan)
 
+15. [internal vs external SR](https://github.com/ices-eg/MGWG/wiki/internal-vs-external-SR) (N Cadigan)
+
 ***
 
 ## Evaluation of Topics
