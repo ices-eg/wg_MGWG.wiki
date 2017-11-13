@@ -1,0 +1,1 @@
+Missing data/short term forecast best practices, in particular regarding variance estimation. 3 different situations: time series not synchronized catches in weight, length Freq of catches and surveys have different starting points; middle of the time series data hole, short term forecast.
