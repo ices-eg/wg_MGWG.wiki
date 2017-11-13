@@ -33,9 +33,9 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 13. [State-space vs. traditional models](State-space) (T Miller)
 
-14. [Evaluating uncertainty](Uncertainty)
+14. [Internal vs. external SR](SR-internal-external) (N Cadigan)
 
-15. [internal vs external SR](https://github.com/ices-eg/MGWG/wiki/internal-vs-external-SR) (N Cadigan)
+15. [Evaluating uncertainty](Uncertainty)
 
 ***
 
