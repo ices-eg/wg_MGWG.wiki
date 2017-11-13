@@ -27,13 +27,13 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 10. [Online stock assessment environments](Online)
 
-11. [Spatial smoothing of catch and survey data](Spatial-smoothing)
+11. [Profile diagnostics and likelihood](Profile-and-likelihood) (N Cadigan)
 
-12. [State-space vs. traditional models](State-space) (T Miller)
+12. [Spatial smoothing of catch and survey data](Spatial-smoothing)
 
-13. [Evaluating uncertainty](Uncertainty)
+13. [State-space vs. traditional models](State-space) (T Miller)
 
-14. [Sensitivity diagnostics](https://github.com/ices-eg/MGWG/wiki/Sensitivity-diagnostics-for-state-space-stock-assessment-models) (N Cadigan)
+14. [Evaluating uncertainty](Uncertainty)
 
 15. [internal vs external SR](https://github.com/ices-eg/MGWG/wiki/internal-vs-external-SR) (N Cadigan)
 
