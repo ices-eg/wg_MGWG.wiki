@@ -39,9 +39,11 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 15. [Evaluating uncertainty](Uncertainty)
 
-16. [Stock recruitment cyclic dynamics for small pelagics](sr-smallpelagics) (E.Jardim)
+16. [Stock recruitment cyclic dynamics for small pelagics](sr-smallpelagics) (E Jardim)
 
-17. [Missing data/short term forecast best practices](data-imputation) (E.Jardim)
+17. [Missing data/short term forecast best practices](data-imputation) (E Jardim)
+
+18. [Retrospective patterns and process variability](Retrospective) (A Nielsen)
 
 ***
 
