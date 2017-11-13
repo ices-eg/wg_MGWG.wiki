@@ -31,6 +31,8 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 12. [Spatial smoothing of catch and survey data](Spatial-smoothing)
 
+13. [Spatially explicit stock assessment](Spatial-assessment) (JJ Poos)
+
 13. [State-space vs. traditional models](State-space) (T Miller)
 
 14. [Internal vs. external SR](SR-internal-external) (N Cadigan)
