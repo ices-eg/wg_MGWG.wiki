@@ -13,23 +13,23 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 3. [Data-limited stock assessment](Data-limited)
 
-4. [Fitting models to unaggregated data](High-resolution)
+4. [Incorporating data uncertainty](Data-uncertainty) (N Cadigan)
 
-5. [Fitting models to length data](Length-data)
+5. [Fitting models to unaggregated data](High-resolution)
 
-6. [Methods to evaluate MPAs](MPA) (R Hilborn)
+6. [Fitting models to length data](Length-data)
 
-7. [Management strategy evaluation](MSE)
+7. [Methods to evaluate MPAs](MPA) (R Hilborn)
 
-8. [Online stock assessment environments](Online)
+8. [Management strategy evaluation](MSE)
 
-9. [Spatial smoothing of catch and survey data](Spatial-smoothing)
+9. [Online stock assessment environments](Online)
 
-10. [State-space vs. traditional models](State-space) (T Miller)
+10. [Spatial smoothing of catch and survey data](Spatial-smoothing)
 
-11. [Evaluating uncertainty](Uncertainty)
+11. [State-space vs. traditional models](State-space) (T Miller)
 
-12. [Data Uncertainty](https://github.com/ices-eg/MGWG/wiki/Data-uncertainty) (N Cadigan)
+12. [Evaluating uncertainty](Uncertainty)
 
 13. [M process error](https://github.com/ices-eg/MGWG/wiki/M-process-errors) (N Cadigan)
 
