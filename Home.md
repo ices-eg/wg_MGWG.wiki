@@ -33,17 +33,19 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 13. [Spatially explicit stock assessment](Spatial-assessment) (JJ Poos)
 
-13. [State-space vs. traditional models](State-space) (T Miller)
+14. [State-space vs. traditional models](State-space) (T Miller)
 
-14. [Internal vs. external stock recruitment](SR-estimation) (N Cadigan)
+15. [Internal vs. external stock recruitment](SR-estimation) (N Cadigan)
 
-15. [Evaluating uncertainty](Uncertainty)
+16. [Evaluating uncertainty](Uncertainty)
 
-16. [Stock recruitment cyclic dynamics for small pelagics](sr-smallpelagics) (E Jardim)
+17. [Stock recruitment cyclic dynamics for small pelagics](sr-smallpelagics) (E Jardim)
 
-17. [Missing data/short term forecast best practices](data-imputation) (E Jardim)
+18. [Missing data/short term forecast best practices](data-imputation) (E Jardim)
 
-18. [Retrospective patterns and process variability](Retrospective) (A Nielsen)
+19. [Retrospective patterns and process variability](Retrospective) (A Nielsen)
+
+20. [Selectivity as part of management advice](Selectivity)
 
 ***
 
