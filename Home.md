@@ -7,39 +7,39 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 ## List of Potential Research Topics
 
-2. [Appropriate level of model complexity](Complexity)
+1. [Appropriate level of model complexity](Complexity)
 
-3. [Data-limited stock assessment](Data-limited)
+2. [Data-limited stock assessment](Data-limited)
 
-4. [Incorporating data uncertainty](Data-uncertainty) (N Cadigan)
+3. [Incorporating data uncertainty](Data-uncertainty) (N Cadigan)
 
-5. [Fitting models to unaggregated data](High-resolution)
+4. [Fitting models to unaggregated data](High-resolution)
 
-6. [Fitting models to length data](Length-data)
+5. [Fitting models to length data](Length-data)
 
-7. [M in a state-space assessment model](M-process-error) (N Cadigan)
+6. [M in a state-space assessment model](M-process-error) (N Cadigan)
 
-8. [Methods to evaluate MPAs](MPA) (R Hilborn)
+7. [Methods to evaluate MPAs](MPA) (R Hilborn)
 
-11. [Profile diagnostics and likelihood](Profile-and-likelihood) (N Cadigan)
+8. [Profile diagnostics and likelihood](Profile-and-likelihood) (N Cadigan)
 
-12. [Spatial smoothing of catch and survey data](Spatial-smoothing)
+9. [Spatial smoothing of catch and survey data](Spatial-smoothing)
 
-13. [Spatially explicit stock assessment](Spatial-assessment) (JJ Poos)
+10. [Spatially explicit stock assessment](Spatial-assessment) (JJ Poos)
 
-14. [State-space vs. traditional models](State-space) (T Miller)
+11. [State-space vs. traditional models](State-space) (T Miller)
 
-15. [Internal vs. external stock recruitment](SR-estimation) (N Cadigan)
+12. [Internal vs. external stock recruitment](SR-estimation) (N Cadigan)
 
-16. [Evaluating uncertainty](Uncertainty)
+13. [Evaluating uncertainty](Uncertainty)
 
-17. [Stock recruitment cyclic dynamics for small pelagics](sr-smallpelagics) (E Jardim)
+14. [Stock recruitment cyclic dynamics for small pelagics](sr-smallpelagics) (E Jardim)
 
-18. [Missing data/short term forecast best practices](data-imputation) (E Jardim)
+15. [Missing data/short term forecast best practices](data-imputation) (E Jardim)
 
-19. [Retrospective patterns and process variability](Retrospective) (A Nielsen)
+16. [Retrospective patterns and process variability](Retrospective) (A Nielsen)
 
-20. [Selectivity as part of management advice](Selectivity)
+17. [Selectivity as part of management advice](Selectivity)
 
 ***
 
