@@ -7,8 +7,6 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 ## List of Potential Research Topics
 
-1. [Collinearity among survey time-series](Collinear-surveys) (N Hintzen)
-
 2. [Appropriate level of model complexity](Complexity)
 
 3. [Data-limited stock assessment](Data-limited)
@@ -22,10 +20,6 @@ practical matters regarding the upcoming meeting in Woods Hole)
 7. [M in a state-space assessment model](M-process-error) (N Cadigan)
 
 8. [Methods to evaluate MPAs](MPA) (R Hilborn)
-
-9. [Management strategy evaluation](MSE)
-
-10. [Online stock assessment environments](Online-environments)
 
 11. [Profile diagnostics and likelihood](Profile-and-likelihood) (N Cadigan)
 
