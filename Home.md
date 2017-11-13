@@ -7,27 +7,27 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 ## List of Potential Research Topics
 
-1. [Appropriate level of model complexity](Complexity)
+1. [Collinearity among survey time-series](Collinear-surveys) (N Hintzen)
 
-2. [Data-limited stock assessment](Data-limited)
+2. [Appropriate level of model complexity](Complexity)
 
-3. [Fitting models to unaggregated data](High-resolution)
+3. [Data-limited stock assessment](Data-limited)
 
-4. [Fitting models to length data](Length-data)
+4. [Fitting models to unaggregated data](High-resolution)
 
-5. [Methods to evaluate MPAs](MPA) (R Hilborn)
+5. [Fitting models to length data](Length-data)
 
-6. [Management strategy evaluation](MSE)
+6. [Methods to evaluate MPAs](MPA) (R Hilborn)
 
-7. [Online stock assessment environments](Online)
+7. [Management strategy evaluation](MSE)
 
-8. [Spatial smoothing of catch and survey data](Spatial-smoothing)
+8. [Online stock assessment environments](Online)
 
-9. [State-space vs. traditional models](State-space) (T Miller)
+9. [Spatial smoothing of catch and survey data](Spatial-smoothing)
 
-10. [Evaluating uncertainty](Uncertainty)
+10. [State-space vs. traditional models](State-space) (T Miller)
 
-11. [Co-linearity among survey time-series](colinear)
+11. [Evaluating uncertainty](Uncertainty)
 
 12. [Data Uncertainty](https://github.com/ices-eg/MGWG/wiki/Data-uncertainty) (N Cadigan)
 
