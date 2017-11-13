@@ -1,4 +1,4 @@
-### Internal vs. external SR
+### Internal vs. external stock recruitment
 
 (N Cadigan)
 

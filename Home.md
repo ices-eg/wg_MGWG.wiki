@@ -35,7 +35,7 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 13. [State-space vs. traditional models](State-space) (T Miller)
 
-14. [Internal vs. external SR](SR-internal-external) (N Cadigan)
+14. [Internal vs. external stock recruitment](SR-estimation) (N Cadigan)
 
 15. [Evaluating uncertainty](Uncertainty)
 
