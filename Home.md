@@ -19,19 +19,19 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 6. [Fitting models to length data](Length-data)
 
-7. [Methods to evaluate MPAs](MPA) (R Hilborn)
+7. [M in a state-space assessment model](M-process-error) (N Cadigan)
 
-8. [Management strategy evaluation](MSE)
+8. [Methods to evaluate MPAs](MPA) (R Hilborn)
 
-9. [Online stock assessment environments](Online)
+9. [Management strategy evaluation](MSE)
 
-10. [Spatial smoothing of catch and survey data](Spatial-smoothing)
+10. [Online stock assessment environments](Online)
 
-11. [State-space vs. traditional models](State-space) (T Miller)
+11. [Spatial smoothing of catch and survey data](Spatial-smoothing)
 
-12. [Evaluating uncertainty](Uncertainty)
+12. [State-space vs. traditional models](State-space) (T Miller)
 
-13. [M process error](https://github.com/ices-eg/MGWG/wiki/M-process-errors) (N Cadigan)
+13. [Evaluating uncertainty](Uncertainty)
 
 14. [Sensitivity diagnostics](https://github.com/ices-eg/MGWG/wiki/Sensitivity-diagnostics-for-state-space-stock-assessment-models) (N Cadigan)
 
