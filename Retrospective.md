@@ -2,7 +2,9 @@
 
 (A Nielsen)
 
-Ability of different modelling approaches to deal with retrospective patterns.
+
+Retrospective patterns are often caused something changing over time (selectivity, natural mortality, catchability, uncertainty) which is assumed constant in the model. State-space models can include time-varying issues. Are state-space assessment models helpful in dealing with and diagnosing where in the model there are things changing over time?  
+
 
 ***
 
