@@ -6,4 +6,4 @@ It is common practice to exclude covariates in statistical models if they are co
 Questions at hand are:
 - What are the options to deal with collinearity in survey indices (other than removing survey series)
 - What diagnostics would be most useful to inform on collinearity
-- To what extend are assessment models 'vulnerable' for collinearity in survey indices
+- To what extent are assessment models 'vulnerable' for collinearity in survey indices
