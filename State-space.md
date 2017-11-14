@@ -20,4 +20,4 @@ Another working group already working on this?    | Not likely
 How can this be structured into a journal paper?  |
 What kind of work is required, and how much work? |
 Participants that would like to work on this?     | Tim Miller, Anders Nielsen, Andres Stoerksen Stordal, Arni  Magnusson, Casper Berg, Chris Legault, Cole Monahan, Craig Marsh, Jacob Kasper, Vanessa Trijoulet, Kelli Johnson, Jon Deroba, Niels Hintzen, Noel Cadigan
-Who would like to lead, what will coauthors do?   |
+Who would like to lead, what will coauthors do?   | Tim Miller
