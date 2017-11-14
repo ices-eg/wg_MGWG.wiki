@@ -24,6 +24,10 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 ***
 
+See also: [Strawman paper organization](Strawman)
+
+***
+
 ## Evaluation of Topics
 
 The main objective of this first meeting is to identify the research topics that
