@@ -43,6 +43,14 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 ***
 
+## Set aside for Later Consideration
+
+1. [Collinearity among survey time-series](Collinear-surveys) (N Hintzen)
+
+2. [Management strategy evaluation](MSE)
+
+3. [Online stock assessment environments](Online-environments)
+
 ## Evaluation of Topics
 
 The main objective of this first meeting is to identify the research topics that
