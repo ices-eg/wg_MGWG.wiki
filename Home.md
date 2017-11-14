@@ -13,43 +13,43 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 3. [Incorporating data uncertainty](Data-uncertainty) (N Cadigan)
 
-4. [Fitting models to unaggregated data](High-resolution)
+4. [M in a state-space assessment model](M-process-error) (N Cadigan)
 
-5. [Fitting models to length data](Length-data)
+5. [Profile diagnostics and likelihood](Profile-and-likelihood) (N Cadigan)
 
-6. [M in a state-space assessment model](M-process-error) (N Cadigan)
+6. [State-space vs. traditional models](State-space) (T Miller)
 
-7. [Methods to evaluate MPAs](MPA) (R Hilborn)
+7. [Internal vs. external stock recruitment](SR-estimation) (N Cadigan)
 
-8. [Profile diagnostics and likelihood](Profile-and-likelihood) (N Cadigan)
+8. [Evaluating uncertainty](Uncertainty)
 
-9. [Spatial smoothing of catch and survey data](Spatial-smoothing)
+9. [Retrospective patterns and process variability](Retrospective) (A Nielsen)
 
-10. [Spatially explicit stock assessment](Spatial-assessment) (JJ Poos)
-
-11. [State-space vs. traditional models](State-space) (T Miller)
-
-12. [Internal vs. external stock recruitment](SR-estimation) (N Cadigan)
-
-13. [Evaluating uncertainty](Uncertainty)
-
-14. [Stock recruitment cyclic dynamics for small pelagics](sr-smallpelagics) (E Jardim)
-
-15. [Missing data/short term forecast best practices](data-imputation) (E Jardim)
-
-16. [Retrospective patterns and process variability](Retrospective) (A Nielsen)
-
-17. [Selectivity as part of management advice](Selectivity)
+10. [Selectivity as part of management advice](Selectivity)
 
 ***
 
-## Set aside for Later Consideration
+## Set Aside for Later Consideration
 
 1. [Collinearity among survey time-series](Collinear-surveys) (N Hintzen)
 
 2. [Management strategy evaluation](MSE)
 
 3. [Online stock assessment environments](Online-environments)
+
+4. [Fitting models to unaggregated data](High-resolution)
+
+5. [Fitting models to length data](Length-data)
+
+6. [Methods to evaluate MPAs](MPA) (R Hilborn)
+
+7. [Spatial smoothing of catch and survey data](Spatial-smoothing)
+
+8. [Spatially explicit stock assessment](Spatial-assessment) (JJ Poos)
+
+9. [Stock recruitment cyclic dynamics for small pelagics](sr-smallpelagics) (E Jardim)
+
+10. [Missing data/short term forecast best practices](data-imputation) (E Jardim)
 
 ## Evaluation of Topics
 
