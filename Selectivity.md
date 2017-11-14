@@ -22,6 +22,10 @@ Criteria | Comments
 -------- | --------
 Important for many stock assessment scientists?   |
 Standard papers that people cite for this topic?  |
+Size-selective fishing gear and life history evolution in the Northeast Arctic cod
+http://archimer.ifremer.fr/doc/00000/6867/
+CAPAM selectivity 
+http://www.capamresearch.org/current-projects/selectivity
 Another working group already working on this?    |
 How can this be structured into a journal paper?  |
 What kind of work is required, and how much work? |
