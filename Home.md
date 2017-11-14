@@ -58,7 +58,7 @@ like:
 
 ## Set Aside for Later Consideration
 
-(Based on ranking by attendees)
+The following topics have been set aside, based on ranking by WG attendees.
 
 1. [Collinearity among survey time-series](Collinear-surveys)
 
