@@ -15,9 +15,9 @@ Perhaps we can contribute:
 Criteria | Comments
 -------- | --------
 Important for many stock assessment scientists?   |
-Standard papers that people cite for this topic?  |
+Standard papers that people cite for this topic?  | [Szuwalski et al. 2017: Reducing retrospective patterns](https://doi.org/10.1093/icesjms/fsx159)
 Another working group already working on this?    |
 How can this be structured into a journal paper?  |
 What kind of work is required, and how much work? |
-Participants that would like to work on this?     |Kelli, 
+Participants that would like to work on this?     | Tim Miller, Anders Nielsen, Chris Legault, Vanessa Trijoulet, Kelli Johnson, and others
 Who would like to lead, what will coauthors do?   |
