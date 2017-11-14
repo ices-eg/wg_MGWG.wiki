@@ -19,5 +19,5 @@ Standard papers that people cite for this topic?  | [Szuwalski et al. 2017: Redu
 Another working group already working on this?    |
 How can this be structured into a journal paper?  |
 What kind of work is required, and how much work? |
-Participants that would like to work on this?     | Tim Miller, Anders Nielsen, Chris Legault, Vanessa Trijoulet, Kelli Johnson, and others
+Participants that would like to work on this?     | Tim Miller, Anders Nielsen, Chris Legault, Vanessa Trijoulet, Kelli Johnson, Jon Deroba, and others
 Who would like to lead, what will coauthors do?   |
