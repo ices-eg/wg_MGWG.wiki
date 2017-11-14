@@ -31,7 +31,7 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 ## Set Aside for Later Consideration
 
-1. [Collinearity among survey time-series](Collinear-surveys) (N Hintzen)
+1. [Collinearity among survey time-series](Collinear-surveys)
 
 2. [Management strategy evaluation](MSE)
 
@@ -41,15 +41,15 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 5. [Fitting models to length data](Length-data)
 
-6. [Methods to evaluate MPAs](MPA) (R Hilborn)
+6. [Methods to evaluate MPAs](MPA)
 
 7. [Spatial smoothing of catch and survey data](Spatial-smoothing)
 
-8. [Spatially explicit stock assessment](Spatial-assessment) (JJ Poos)
+8. [Spatially explicit stock assessment](Spatial-assessment)
 
-9. [Stock recruitment cyclic dynamics for small pelagics](sr-smallpelagics) (E Jardim)
+9. [Stock recruitment cyclic dynamics for small pelagics](sr-smallpelagics)
 
-10. [Missing data/short term forecast best practices](data-imputation) (E Jardim)
+10. [Missing data/short term forecast best practices](data-imputation)
 
 ## Evaluation of Topics
 
