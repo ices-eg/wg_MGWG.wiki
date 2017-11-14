@@ -20,6 +20,8 @@ Paper 2:
 4. Fit stock-recruitment using VPA output
 5. May also want to consider alternative S-R models in simulation and estimation
 
+***
+
 Paper 3:
 
 ### Comparison of uncertainty estimation using different models:
@@ -27,6 +29,8 @@ Paper 3:
 2. Fit state-space models and estimate uncertainty
 3. Fit SCAA models and estimate uncertainty
 4. Fit VPA models and estimate uncertainty
+
+***
 
 Paper 4:
 
