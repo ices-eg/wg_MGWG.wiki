@@ -12,15 +12,12 @@ practical matters regarding the upcoming meeting in Woods Hole)
    * [Profile diagnostics and likelihood](Profile-and-likelihood) (N Cadigan), 6
    * [M in a state-space assessment model](M-process-error) (N Cadigan), 5
 
-2. [Evaluating uncertainty](Uncertainty), 8
-   * [Incorporating data uncertainty](Data-uncertainty) (N Cadigan), 6
+2. [Internal vs. external stock recruitment](SR-estimation) (N Cadigan), 7
 
-3. [Internal vs. external stock recruitment](SR-estimation) (N Cadigan), 7
-
-4. [Appropriate level of model complexity](Complexity), 6
+3. [Appropriate level of model complexity](Complexity), 6
    * [Data-limited stock assessment](Data-limited), 5
 
-5. [Selectivity as part of management advice](Selectivity), 6
+4. [Selectivity as part of management advice](Selectivity), 6
 
 ***
 
@@ -78,3 +75,6 @@ The following topics have been set aside, based on ranking by WG attendees.
 9. [Stock recruitment cyclic dynamics for small pelagics](sr-smallpelagics)
 
 10. [Missing data/short term forecast best practices](data-imputation)
+
+11. [Evaluating uncertainty](Uncertainty), 8
+    * [Incorporating data uncertainty](Data-uncertainty) (N Cadigan), 6
