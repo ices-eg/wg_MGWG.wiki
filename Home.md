@@ -58,6 +58,8 @@ like:
 
 ## Set Aside for Later Consideration
 
+(Based on ranking by attendees)
+
 1. [Collinearity among survey time-series](Collinear-surveys)
 
 2. [Management strategy evaluation](MSE)
