@@ -11,5 +11,5 @@ Standard papers that people cite for this topic?  | Cotter et al (2004) Fish and
 Another working group already working on this?    |
 How can this be structured into a journal paper?  |
 What kind of work is required, and how much work? |
-Participants that would like to work on this?     |
+Participants that would like to work on this?     | Alejandro Yanez, Brandon Chasco, Dvora Hart, Geir Olve Sorvik, Helen Takade-Heumacher, Liz Brooks, Patrick Lynch
 Who would like to lead, what will coauthors do?   |
