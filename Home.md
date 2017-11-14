@@ -29,28 +29,6 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 ***
 
-## Set Aside for Later Consideration
-
-1. [Collinearity among survey time-series](Collinear-surveys)
-
-2. [Management strategy evaluation](MSE)
-
-3. [Online stock assessment environments](Online-environments)
-
-4. [Fitting models to unaggregated data](High-resolution)
-
-5. [Fitting models to length data](Length-data)
-
-6. [Methods to evaluate MPAs](MPA)
-
-7. [Spatial smoothing of catch and survey data](Spatial-smoothing)
-
-8. [Spatially explicit stock assessment](Spatial-assessment)
-
-9. [Stock recruitment cyclic dynamics for small pelagics](sr-smallpelagics)
-
-10. [Missing data/short term forecast best practices](data-imputation)
-
 ## Evaluation of Topics
 
 The main objective of this first meeting is to identify the research topics that
@@ -75,3 +53,27 @@ like:
   write this together?
 
 * Who would like to lead this group and what will the role of coauthors be?
+
+***
+
+## Set Aside for Later Consideration
+
+1. [Collinearity among survey time-series](Collinear-surveys)
+
+2. [Management strategy evaluation](MSE)
+
+3. [Online stock assessment environments](Online-environments)
+
+4. [Fitting models to unaggregated data](High-resolution)
+
+5. [Fitting models to length data](Length-data)
+
+6. [Methods to evaluate MPAs](MPA)
+
+7. [Spatial smoothing of catch and survey data](Spatial-smoothing)
+
+8. [Spatially explicit stock assessment](Spatial-assessment)
+
+9. [Stock recruitment cyclic dynamics for small pelagics](sr-smallpelagics)
+
+10. [Missing data/short term forecast best practices](data-imputation)
