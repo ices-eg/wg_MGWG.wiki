@@ -8,24 +8,19 @@ practical matters regarding the upcoming meeting in Woods Hole)
 ## List of Potential Research Topics
 
 1. [State-space vs. traditional models](State-space) (T Miller), 12
+   * [Retrospective patterns and process variability](Retrospective) (A Nielsen), 8
+   * [Profile diagnostics and likelihood](Profile-and-likelihood) (N Cadigan), 6
+   * [M in a state-space assessment model](M-process-error) (N Cadigan), 5
 
 2. [Evaluating uncertainty](Uncertainty), 8
+   * [Incorporating data uncertainty](Data-uncertainty) (N Cadigan), 6
 
-3. [Retrospective patterns and process variability](Retrospective) (A Nielsen), 8
+3. [Internal vs. external stock recruitment](SR-estimation) (N Cadigan), 7
 
-4. [Internal vs. external stock recruitment](SR-estimation) (N Cadigan), 7
+4. [Appropriate level of model complexity](Complexity), 6
+   * [Data-limited stock assessment](Data-limited), 5
 
-5. [Appropriate level of model complexity](Complexity), 6
-
-6. [Incorporating data uncertainty](Data-uncertainty) (N Cadigan), 6
-
-7. [Profile diagnostics and likelihood](Profile-and-likelihood) (N Cadigan), 6
-
-8. [Selectivity as part of management advice](Selectivity), 6
-
-9. [Data-limited stock assessment](Data-limited), 5
-
-10. [M in a state-space assessment model](M-process-error) (N Cadigan), 5
+5. [Selectivity as part of management advice](Selectivity), 6
 
 ***
 
