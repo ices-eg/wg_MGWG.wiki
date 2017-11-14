@@ -13,7 +13,7 @@ Additional perspective on modelling assessment model outputs is given by Brooks 
 Criteria | Comments
 -------- | --------
 Important for many stock assessment scientists?   |
-Standard papers that people cite for this topic?  | [Brooks and Deroba 2015] (https://doi.org/10.1139/cjfas-2014-0231)
+Standard papers that people cite for this topic?  | [Brooks and Deroba 2015](https://doi.org/10.1139/cjfas-2014-0231)
 Another working group already working on this?    |
 How can this be structured into a journal paper?  |
 What kind of work is required, and how much work? |
