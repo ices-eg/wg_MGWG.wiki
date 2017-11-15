@@ -5,7 +5,7 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 ***
 
-## List of Potential Research Topics
+## List of Active Research Topics
 
 1. [State-space vs. traditional models](State-space) (T Miller), 12
    * [Retrospective patterns and process variability](Retrospective) (A Nielsen), 8
@@ -19,9 +19,23 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 4. [Selectivity as part of management advice](Selectivity), 6
 
+See also: [Strawman paper organization](Strawman)
+
 ***
 
-See also: [Strawman paper organization](Strawman)
+## Git Commands
+
+Command | Purpose
+------- | --------
+`git clone`  | download a project from GitHub to computer
+`git status` | review changes I have made
+`git diff`   | view what has changed
+`git commit` | commit changes to my local repository
+`git push`   | push commits to remote repository
+`git pull`   | get newest changes from repote repository
+`git log`    | view history
+
+Also: `git add`, `git rm`, `git merge`
 
 ***
 
