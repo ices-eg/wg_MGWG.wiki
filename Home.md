@@ -37,6 +37,15 @@ Command | Purpose
 
 Also: `git add`, `git rm`, `git merge`
 
+Official GitHub help page links can be found at the bottom of the
+[ices-tools-dev/doc](https://github.com/ices-tools-dev/doc) page, and a link to
+the official Git handbook is provided in the bottom section of the
+[ices-tools-prod/doc](https://github.com/ices-tools-prod/doc#52-development-tools).
+
+Many people use Git through RStudio. Other useful links related to Git include:
+* https://git-for-windows.github.io/
+* https://tortoisegit.org/download/
+
 ***
 
 ## Evaluation of Topics
