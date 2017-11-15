@@ -43,7 +43,8 @@ the official Git handbook is provided in the bottom section of the
 [ices-tools-prod/doc](https://github.com/ices-tools-prod/doc#52-development-tools).
 
 Many people use Git through RStudio. Other useful links related to Git include:
-* https://git-for-windows.github.io/
+* https://git-scm.com/downloads
+* https://git-for-windows.github.io
 * https://tortoisegit.org/download/
 
 ***
