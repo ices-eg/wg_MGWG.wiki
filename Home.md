@@ -23,6 +23,27 @@ See also: [Strawman paper organization](Strawman)
 
 ***
 
+***
+
+## Proposal Format
+
+* Working title
+* Participants
+  * Leader(s)
+* Background
+  * Area of research
+  * Brief literature review
+  * Remaining questions
+  * Why is this important
+* Objectives
+* Plan
+  * Methods, data
+  * Tasks, who's doing what
+  * Milestones, timeline
+* References
+
+***
+
 ## Git Commands
 
 Command | Purpose
