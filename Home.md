@@ -41,6 +41,8 @@ See also: [Strawman paper organization](Strawman)
   * Tasks, who's doing what
   * Milestones, timeline
 * References
+* Appendix
+  * Preliminary diagram, table, plots
 
 ***
 
