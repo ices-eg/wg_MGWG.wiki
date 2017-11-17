@@ -29,7 +29,7 @@ See also: [Strawman paper organization](Strawman)
 
 * Working title
 * Participants
-  * Leader(s)
+  * Coordinator(s)
 * Background
   * Area of research
   * Brief literature review
