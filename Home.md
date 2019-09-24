@@ -23,8 +23,6 @@ See also: [Strawman paper organization](Strawman)
 
 ***
 
-***
-
 ## Proposal Format
 
 * Working title
