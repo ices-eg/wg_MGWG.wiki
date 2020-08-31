@@ -14,10 +14,11 @@ practical matters regarding the upcoming meeting in Woods Hole)
 
 2. [Internal vs. external stock recruitment](SR-estimation) (N Cadigan), 7
 
-3. [Appropriate level of model complexity](Complexity), 6
-   * [Data-limited stock assessment](Data-limited), 5
+3. [Selectivity as part of management advice](Selectivity), 6
 
-4. [Selectivity as part of management advice](Selectivity), 6
+4. [Time-varying selectivity](../tree/master/time-varying)
+
+5. [Length distributions and stock status](../tree/master/length-dist)
 
 See also: [Strawman paper organization](Strawman)
 
@@ -123,3 +124,6 @@ The following topics have been set aside, based on ranking by WG attendees.
 
 11. [Evaluating uncertainty](Uncertainty), 8
     * [Incorporating data uncertainty](Data-uncertainty) (N Cadigan), 6
+
+12. [Appropriate level of model complexity](Complexity), 6
+    * [Data-limited stock assessment](Data-limited), 5
